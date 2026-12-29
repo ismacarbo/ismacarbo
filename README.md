@@ -37,7 +37,7 @@ My work focuses on bridging **algorithmic research and real-world robotic system
 
 ### 🌐 More
 
-- Portfolio: https://ismacarbo.com/portfolio  
+- Portfolio: https://ismacarbo.org
 
 ---
 
